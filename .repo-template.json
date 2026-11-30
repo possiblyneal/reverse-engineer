@@ -3,7 +3,7 @@
   "template": {
     "repository": "https://github.com/possiblyneal/template",
     "subtree": "apps/github-repository-template/src/base-repo",
-    "commit": "26b76d2253fed8a024b47371b695292d740f76eb"
+    "commit": "ca90a435642137388c59fc2be9ea3eecbd732ce6"
   },
   "destination": {
     "repository": "possiblyneal/reverse-engineer",
